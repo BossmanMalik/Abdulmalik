@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\GuestBook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D0AB3A1-C73D-40FE-A54D-00D7824866D8}|GuestBook\\GuestBook.ccproj|C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Web\\GuestBook_WebRole.csproj||{C1C21263-6FDE-4EC2-9D4C-2B238680F849}",
+      "RelativeMoniker": "D:0:0:{9D0AB3A1-C73D-40FE-A54D-00D7824866D8}|GuestBook\\GuestBook.ccproj|solutionrelative:GuestBook_Web\\GuestBook_WebRole.csproj||{C1C21263-6FDE-4EC2-9D4C-2B238680F849}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06880C9A-30BD-4390-B9C1-1F389C9CF04F}|GuestBook_WorkerRole\\GuestBook_WorkerRole.csproj|c:\\users\\user\\source\\repos\\guestbook\\guestbook_workerrole\\workerrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06880C9A-30BD-4390-B9C1-1F389C9CF04F}|GuestBook_WorkerRole\\GuestBook_WorkerRole.csproj|solutionrelative:guestbook_workerrole\\workerrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9411AAC0-DA02-48D7-B509-F927F5FF3268}|GuestBook_Web\\GuestBook_WebRole.csproj|C:\\Users\\user\\source\\repos\\GuestBook\\guestbook_web\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9411AAC0-DA02-48D7-B509-F927F5FF3268}|GuestBook_Web\\GuestBook_WebRole.csproj|solutionrelative:guestbook_web\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9411AAC0-DA02-48D7-B509-F927F5FF3268}|GuestBook_Web\\GuestBook_WebRole.csproj|c:\\users\\user\\source\\repos\\guestbook\\guestbook_web\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9411AAC0-DA02-48D7-B509-F927F5FF3268}|GuestBook_Web\\GuestBook_WebRole.csproj|solutionrelative:guestbook_web\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B41845B6-69E1-4192-8D6F-3C0614E67D09}|GuestBook_Data\\GuestBook_Data.csproj|c:\\users\\user\\source\\repos\\guestbook\\guestbook_data\\guestbookdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B41845B6-69E1-4192-8D6F-3C0614E67D09}|GuestBook_Data\\GuestBook_Data.csproj|solutionrelative:guestbook_data\\guestbookdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B41845B6-69E1-4192-8D6F-3C0614E67D09}|GuestBook_Data\\GuestBook_Data.csproj|c:\\users\\user\\source\\repos\\guestbook\\guestbook_data\\guestbookentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B41845B6-69E1-4192-8D6F-3C0614E67D09}|GuestBook_Data\\GuestBook_Data.csproj|solutionrelative:guestbook_data\\guestbookentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GuestBook_WebRole [Role]",
+              "DocumentMoniker": "WindowsAzure: GuestBook.GuestBook_WebRole",
+              "ToolTip": "WindowsAzure: GuestBook.GuestBook_WebRole [Role]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-25T07:30:15.078Z",
+              "EditorCaption": " [Role]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Web\\Default.aspx",
+              "RelativeDocumentMoniker": "GuestBook_Web\\Default.aspx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Web\\Default.aspx",
+              "RelativeToolTip": "GuestBook_Web\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-25T07:28:18.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Web\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "GuestBook_Web\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Web\\Default.aspx.cs",
+              "RelativeToolTip": "GuestBook_Web\\Default.aspx.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T23:20:11.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GuestBookDataContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Data\\GuestBookDataContext.cs",
+              "RelativeDocumentMoniker": "GuestBook_Data\\GuestBookDataContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Data\\GuestBookDataContext.cs",
+              "RelativeToolTip": "GuestBook_Data\\GuestBookDataContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T23:16:32.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GuestBookEntry.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Data\\GuestBookEntry.cs",
+              "RelativeDocumentMoniker": "GuestBook_Data\\GuestBookEntry.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_Data\\GuestBookEntry.cs",
+              "RelativeToolTip": "GuestBook_Data\\GuestBookEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T23:15:43.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorkerRole.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_WorkerRole\\WorkerRole.cs",
+              "RelativeDocumentMoniker": "GuestBook_WorkerRole\\WorkerRole.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\GuestBook\\GuestBook_WorkerRole\\WorkerRole.cs",
+              "RelativeToolTip": "GuestBook_WorkerRole\\WorkerRole.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T22:12:19.199Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
